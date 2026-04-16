@@ -1,0 +1,97 @@
+﻿@using WomanCoreShop.Models
+@model IEnumerable<CategoryEntity>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+}
+
+@section HeadContent
+{
+    <title>Категорії — SKINZ</title>
+    <meta name="description" content="Боді, сукні, топи, нижня білизна та комбінезони. Сучасний жіночий одяг від українського бренду SKINZ." />
+
+}
+
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+    <div class="container-xl">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/">Головна</a></li>
+                <li class="breadcrumb-item active">Категорії</li>
+            </ol>
+        </nav>
+        <h1 class="page-header-title">Всі категорії</h1>
+        <p class="page-header-desc">Знайдіть своє ідеальне вбрання серед більш ніж 200 моделей</p>
+    </div>
+</div>
+
+<!-- CATEGORIES GRID -->
+<section class="section">
+    <div class="container-xl">
+        <div class="text-center mb-5">
+            <p class="section-eyebrow">Колекція</p>
+            <h2 class="section-title">Одяг для кожного моменту</h2>
+        </div>
+        <div class="row g-3">
+
+            @foreach (var item in Model)
+            {
+                <div class="col-6 col-md-4 col-lg-3 aos-fade">
+                    <a href="#" class="category-card">
+                        <div class="category-card-img"><img src="@item.Image" alt="@item.Name" /></div>
+                        <div class="category-card-overlay"></div>
+                        <div class="category-card-body">
+                            <div class="category-card-name">@item.Name</div>                            
+                        </div>
+                        <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+                    </a>
+                </div>
+
+            }
+
+        </div>
+    </div>
+</section>
+
+<!-- SIZE GUIDE -->
+<section class="section bg-surface">
+    <div class="container-xl">
+        <div class="row g-4 align-items-center">
+            <div class="col-lg-5 aos-fade">
+                <p class="section-eyebrow">Розміри</p>
+                <h2 class="section-title">Ідеальна посадка для кожної</h2>
+                <p style="color:var(--color-text-muted);line-height:1.7">
+                    Усі наші вироби шиються в розмірах XS–XL. Детальна таблиця вимірів допоможе обрати ідеальний розмір без примірки.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mt-3">
+                    <div class="size-pill">XS</div>
+                    <div class="size-pill">S</div>
+                    <div class="size-pill">M</div>
+                    <div class="size-pill">L</div>
+                    <div class="size-pill">XL</div>
+                </div>
+                <a href="catalog.html" class="btn-accent mt-4 d-inline-flex align-items-center gap-2" style="padding:0.75rem 2rem;border-radius:6px">
+                    Перейти до каталогу <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+            <div class="col-lg-7 aos-fade" style="transition-delay:0.2s">
+                <div class="table-responsive">
+                    <table class="size-table">
+                        <thead>
+                            <tr><th>Розмір</th><th>Груди, см</th><th>Талія, см</th><th>Стегна, см</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>XS</td><td>80–84</td><td>60–64</td><td>86–90</td></tr>
+                            <tr><td>S</td><td>84–88</td><td>64–68</td><td>90–94</td></tr>
+                            <tr><td>M</td><td>88–92</td><td>68–72</td><td>94–98</td></tr>
+                            <tr><td>L</td><td>92–96</td><td>72–76</td><td>98–102</td></tr>
+                            <tr><td>XL</td><td>96–100</td><td>76–80</td><td>102–106</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

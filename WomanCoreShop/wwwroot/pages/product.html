@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Боді Ribbed Black — SKINZ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+  <link href="../css/main.css" rel="stylesheet"/>
+  <link href="../css/components.css" rel="stylesheet"/>
+  <link href="../css/product-detail.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container-xl">
+    <a class="navbar-brand d-flex align-items-center gap-1" href="../index.html">
+      <span class="logo-text">SKINZ</span><span class="logo-accent">.</span>
+    </a>
+    <!-- Мобільна панель: тема + обране + X/меню -->
+    <div class="d-flex d-lg-none align-items-center gap-1 ms-auto">
+      <button class="nav-icon-btn theme-toggle-btn" id="themeToggleMob" aria-label="Змінити тему" title="Змінити тему"><i class="bi bi-sun"></i></button>
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-expanded="false">
+        <i class="bi bi-list nav-hamburger-icon"></i>
+        <i class="bi bi-x-lg nav-close-icon"></i>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Головна</a></li>
+        <li class="nav-item"><a class="nav-link" href="categories.html">Категорії</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+      </ul>
+      <div class="d-none d-lg-flex align-items-center gap-2">
+        <button id="themeToggle" class="nav-icon-btn theme-toggle-btn" title="Змінити тему" aria-label="Змінити тему"><i class="bi bi-sun"></i></button>
+        <a href="auth.html" class="nav-icon-btn" title="Вхід"><i class="bi bi-person"></i></a>
+        <a href="#" class="nav-icon-btn"><i class="bi bi-search"></i></a>
+        <a href="wishlist.html" class="nav-icon-btn"><i class="bi bi-heart"></i></a>
+        <a href="cart.html" class="nav-icon-btn position-relative">
+          <i class="bi bi-bag"></i><span class="cart-badge">1</span>
+        </a>
+      </div>
+      <div class="d-flex d-lg-none align-items-center gap-3 py-3 mt-1" style="border-top:1px solid var(--color-border)">
+        <a href="auth.html" class="nav-icon-btn" title="Вхід"><i class="bi bi-person"></i></a>
+        <a href="#" class="nav-icon-btn" title="Пошук"><i class="bi bi-search"></i></a>
+        <a href="cart.html" class="nav-icon-btn position-relative" title="Кошик"><i class="bi bi-bag"></i><span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-header">
+  <div class="container-xl">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="../index.html">Головна</a></li>
+        <li class="breadcrumb-item"><a href="catalog.html">Каталог</a></li>
+        <li class="breadcrumb-item"><a href="catalog.html">Боді</a></li>
+        <li class="breadcrumb-item active">Боді Ribbed Black</li>
+      </ol>
+    </nav>
+    <h1 class="page-header-title">Боді Ribbed Black</h1>
+    <p class="page-header-desc">Деталі товару, розміри та варіанти замовлення</p>
+  </div>
+</div>
+
+<!-- PRODUCT -->
+<section class="section-sm">
+  <div class="container-xl">
+    <div class="row g-5">
+      <!-- GALLERY -->
+      <div class="col-lg-6">
+        <div class="product-gallery">
+          <div class="swiper product-gallery-main" id="productGalleryMain">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=700&h=875&fit=crop" alt="Боді Ribbed Black — вид спереду"/>
+              </div>
+              <div class="swiper-slide">
+                <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=700&h=875&fit=crop" alt="Боді Ribbed Black — вид ззаду"/>
+              </div>
+              <div class="swiper-slide">
+                <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=700&h=875&fit=crop" alt="Боді Ribbed Black — деталь"/>
+              </div>
+              <div class="swiper-slide">
+                <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=700&h=875&fit=crop" alt="Боді Ribbed Black — крупний план"/>
+              </div>
+              <div class="swiper-slide">
+                <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=700&h=875&fit=crop" alt="Боді Ribbed Black — збоку"/>
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+          </div>
+          <div class="swiper product-gallery-thumbs" id="productGalleryThumbs">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=200&h=250&fit=crop" alt="Боді фото 1"/></div>
+              <div class="swiper-slide"><img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=200&h=250&fit=crop" alt="Боді фото 2"/></div>
+              <div class="swiper-slide"><img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=200&h=250&fit=crop" alt="Боді фото 3"/></div>
+              <div class="swiper-slide"><img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=200&h=250&fit=crop" alt="Боді фото 4"/></div>
+              <div class="swiper-slide"><img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=200&h=250&fit=crop" alt="Боді фото 5"/></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT INFO -->
+      <div class="col-lg-6">
+        <div class="product-info">
+          <div class="product-info-badges mb-2">
+            <span class="badge-custom badge-hot"><i class="bi bi-fire"></i> Хіт продажів</span>
+            <span class="badge-custom badge-new">Нова колекція 2025</span>
+          </div>
+          <h1 class="product-info-title">Боді Ribbed Black</h1>
+          <div class="product-info-meta">
+            <span class="product-sku">Арт: SKZ-001-BLK</span>
+          </div>
+
+          <div class="product-price-block">
+            <span class="product-price-lg">₴890</span>
+          </div>
+
+          <!-- Color selector -->
+          <div class="product-option-group">
+            <div class="product-option-label">
+              Колір: <strong>Чорний</strong>
+            </div>
+            <div class="color-selector">
+              <a class="color-swatch active" href="product.html" style="background:#1a1a1a" title="Чорний" aria-label="Чорний"></a>
+              <a class="color-swatch" href="product-beige.html" style="background:#f5f0eb" title="Бежевий" aria-label="Бежевий"></a>
+              <a class="color-swatch" href="product-white.html" style="background:#ffffff;border:1px solid #ccc" title="Білий" aria-label="Білий"></a>
+              <a class="color-swatch" href="product-rose.html" style="background:#c2506a" title="Рожевий" aria-label="Рожевий"></a>
+            </div>
+          </div>
+
+          <!-- Size selector -->
+          <div class="product-option-group">
+            <div class="product-option-label d-flex justify-content-between">
+              <span>Розмір: <strong id="selectedSize" style="color:var(--color-text-muted);">— оберіть розмір</strong></span>
+              <a href="#" class="product-size-guide"><i class="bi bi-rulers"></i> Таблиця розмірів</a>
+            </div>
+            <div class="size-selector">
+              <button class="size-btn">XS</button>
+              <button class="size-btn">S</button>
+              <button class="size-btn">M</button>
+              <button class="size-btn">L</button>
+              <button class="size-btn out-of-stock" disabled>XL</button>
+            </div>
+            <p class="size-hint"><i class="bi bi-info-circle"></i> XL тимчасово відсутній</p>
+          </div>
+
+          <!-- Quantity + Add to Cart -->
+          <div class="add-cart-row">
+            <div class="qty-selector">
+              <button class="qty-btn qty-minus" aria-label="Зменшити">−</button>
+              <span class="qty-value">1</span>
+              <button class="qty-btn qty-plus" aria-label="Збільшити">+</button>
+            </div>
+            <button class="btn-add-cart btn-accent" id="addToCartBtn" disabled style="opacity:0.45;cursor:not-allowed;">
+              <i class="bi bi-bag-plus"></i> Додати до кошика
+            </button>
+            <button class="btn-wishlist-lg" aria-label="В обране">
+              <i class="bi bi-heart"></i>
+            </button>
+          </div>
+
+          <!-- Selection hint -->
+          <p id="selectionHint" style="font-size:0.8rem;color:var(--color-text-muted);margin:0.5rem 0 0;display:none;">
+            <i class="bi bi-exclamation-circle"></i> Будь ласка, оберіть розмір
+          </p>
+
+          <!-- Cart success feedback -->
+          <div class="cart-feedback" id="cartFeedback">
+            <i class="bi bi-check-circle-fill"></i> Товар додано до кошика!
+          </div>
+
+          <!-- Shipping info -->
+          <div class="product-shipping-info">
+            <div class="shipping-chip"><i class="bi bi-truck"></i><span>Доставка від ₴1 500</span></div>
+            <div class="shipping-chip"><i class="bi bi-arrow-repeat"></i><span>Повернення 14 днів</span></div>
+            <div class="shipping-chip"><i class="bi bi-shield-check"></i><span>Гарантія якості</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT TABS -->
+    <div class="product-tabs mt-5">
+      <div class="product-tabs-nav">
+        <button class="product-tab active" data-tab="description">Опис</button>
+        <button class="product-tab" data-tab="specs">Характеристики</button>
+        <button class="product-tab" data-tab="care">Догляд</button>
+        <button class="product-tab" data-tab="reviews">Відгуки (87)</button>
+      </div>
+
+      <div id="description" class="product-tab-content active">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <p>Боді <strong>Ribbed Black</strong> — класичний базовий виріб із рубчастого трикотажу. Ідеально сидить по фігурі завдяки еластичному складу тканини. Глибоке декольте V-подібного вирізу та бретелі регулюються.</p>
+            <p>Застібка внизу на кнопки для зручності. Відмінно поєднується з джинсами, брюками та спідницями будь-якого стилю.</p>
+            <ul class="product-feature-list">
+              <li><i class="bi bi-check"></i> Склад: 92% поліамід, 8% еластан</li>
+              <li><i class="bi bi-check"></i> Рубчаста текстура</li>
+              <li><i class="bi bi-check"></i> Застібка на кнопки знизу</li>
+              <li><i class="bi bi-check"></i> Регульовані бретелі</li>
+              <li><i class="bi bi-check"></i> V-подібний виріз</li>
+              <li><i class="bi bi-check"></i> Зроблено в Україні</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="specs" class="product-tab-content">
+        <div class="specs-table-wrap">
+          <table class="specs-table">
+            <tbody>
+              <tr><td>Склад</td><td>92% поліамід, 8% еластан</td></tr>
+              <tr><td>Тип тканини</td><td>Рибана (рубчастий трикотаж)</td></tr>
+              <tr><td>Виріз</td><td>V-подібний глибокий</td></tr>
+              <tr><td>Застібка</td><td>Кнопки знизу (3 шт.)</td></tr>
+              <tr><td>Бретелі</td><td>Регульовані</td></tr>
+              <tr><td>Кольори</td><td>Чорний, бежевий, білий, рожевий</td></tr>
+              <tr><td>Розміри</td><td>XS, S, M, L (XL тимчасово відсутній)</td></tr>
+              <tr><td>Країна виробництва</td><td>Україна</td></tr>
+              <tr><td>Артикул</td><td>SKZ-001-BLK</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="care" class="product-tab-content">
+        <div class="row g-3">
+          <div class="col-sm-6 col-lg-3">
+            <div class="care-card">
+              <div class="care-icon-wrap"><i class="bi bi-droplet-half care-icon"></i></div>
+              <div class="care-label">Ручне або делікатне прання</div>
+              <div class="care-desc">до 30°C</div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="care-card">
+              <div class="care-icon-wrap" style="background:rgba(239,68,68,0.1)"><i class="bi bi-x-circle care-icon care-icon--no"></i></div>
+              <div class="care-label">Не прати в машині</div>
+              <div class="care-desc">Тільки ручне прання</div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="care-card">
+              <div class="care-icon-wrap" style="background:rgba(239,68,68,0.1)"><i class="bi bi-x-circle care-icon care-icon--no"></i></div>
+              <div class="care-label">Без вибілювання</div>
+              <div class="care-desc">Без хлоровмісних засобів</div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="care-card">
+              <div class="care-icon-wrap"><i class="bi bi-thermometer-half care-icon"></i></div>
+              <div class="care-label">Прасування на мінімумі</div>
+              <div class="care-desc">до 110°C, через тканину</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="reviews" class="product-tab-content">
+        <div class="row g-4">
+          <div class="col-lg-3">
+            <div class="reviews-summary">
+              <div class="reviews-score">4.9</div>
+              <div class="stars reviews-stars">★★★★★</div>
+              <div class="reviews-total">87 відгуків</div>
+              <div class="rating-bars mt-3">
+                <div class="rating-bar-row"><span>5★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:89%"></div></div><span>78</span></div>
+                <div class="rating-bar-row"><span>4★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:8%"></div></div><span>7</span></div>
+                <div class="rating-bar-row"><span>3★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:2%"></div></div><span>2</span></div>
+                <div class="rating-bar-row"><span>2★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:0%"></div></div><span>0</span></div>
+                <div class="rating-bar-row"><span>1★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:0%"></div></div><span>0</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-9">
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-author-row">
+                  <div class="review-avatar">А</div>
+                  <div>
+                    <div class="review-author">Анастасія К.</div>
+                    <div class="review-stars">★★★★★</div>
+                  </div>
+                </div>
+                <div class="review-date">15 березня 2025</div>
+              </div>
+              <div class="review-verified"><i class="bi bi-patch-check-fill"></i> Перевірена покупка</div>
+              <p class="review-text">Боді просто шикарне! Матеріал приємний до тіла, сидить ідеально по фігурі. Взяла S — тіло S/M, все підійшло. Замовляю вже вдруге, попереднє досі в ідеальному стані.</p>
+              <div class="review-size"><i class="bi bi-rulers"></i> Розмір: S</div>
+            </div>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-author-row">
+                  <div class="review-avatar">В</div>
+                  <div>
+                    <div class="review-author">Вікторія Л.</div>
+                    <div class="review-stars">★★★★★</div>
+                  </div>
+                </div>
+                <div class="review-date">2 лютого 2025</div>
+              </div>
+              <div class="review-verified"><i class="bi bi-patch-check-fill"></i> Перевірена покупка</div>
+              <p class="review-text">Дуже крутий боді! Чорний колір насичений, не просвічує. Рубчик м'який і тягнеться. Доставка прийшла швидко, упаковка красива.</p>
+              <div class="review-size"><i class="bi bi-rulers"></i> Розмір: M</div>
+            </div>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-author-row">
+                  <div class="review-avatar">І</div>
+                  <div>
+                    <div class="review-author">Ірина М.</div>
+                    <div class="review-stars">★★★★<span style="color:var(--color-text-faint)">★</span></div>
+                  </div>
+                </div>
+                <div class="review-date">18 січня 2025</div>
+              </div>
+              <div class="review-verified"><i class="bi bi-patch-check-fill"></i> Перевірена покупка</div>
+              <p class="review-text">Гарний боді, відповідає опису. Тільки кнопки знизу трохи тугі, але це навіть плюс — не розстібається. В цілому дуже задоволена покупкою!</p>
+              <div class="review-size"><i class="bi bi-rulers"></i> Розмір: S</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RELATED PRODUCTS -->
+    <div class="section-sm">
+      <div class="d-flex align-items-center justify-content-between mb-4">
+        <h3 class="section-title mb-0">Схожі товари</h3>
+        <a href="catalog.html" class="btn-outline-accent" style="padding:0.5rem 1.25rem;font-size:0.875rem;">Всі боді <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-md-3 aos-fade">
+          <div class="product-card">
+            <div class="product-card-img">
+              <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=400&h=500&fit=crop" alt="Боді Lace White"/>
+              <button class="product-card-wishlist"><i class="bi bi-heart"></i></button>
+              <div class="product-card-footer">
+                
+                <a href="product.html" class="btn-card btn-card-detail">Детальніше</a>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-category">Боді</div>
+              <div class="product-card-name">Боді Lace White</div>
+              
+<div class="card-color-dots"><span class="card-color-dot" style="background:#1a1a1a"></span><span class="card-color-dot" style="background:#f5f0eb"></span><span class="card-color-dot" style="background:#c2506a"></span><span class="card-color-dot" style="background:#8B1A2A"></span></div>
+<div class="product-price-row"><span class="product-price">₴1 150</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 aos-fade" style="transition-delay:0.1s">
+          <div class="product-card">
+            <div class="product-card-img">
+              <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=400&h=500&fit=crop" alt="Боді Mesh Black"/>
+              <button class="product-card-wishlist"><i class="bi bi-heart"></i></button>
+              <div class="product-card-footer">
+                
+                <a href="product.html" class="btn-card btn-card-detail">Детальніше</a>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-category">Боді</div>
+              <div class="product-card-name">Боді Mesh Black</div>
+              
+<div class="card-color-dots"><span class="card-color-dot" style="background:#f5f5f5;outline:1.5px solid rgba(0,0,0,0.18)"></span><span class="card-color-dot" style="background:#1a1a1a"></span><span class="card-color-dot" style="background:#c2506a"></span></div>
+<div class="product-price-row"><span class="product-price">₴760</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 aos-fade" style="transition-delay:0.2s">
+          <div class="product-card">
+            <div class="product-card-img">
+              <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=400&h=500&fit=crop" alt="Боді Satin Beige"/>
+              <button class="product-card-wishlist"><i class="bi bi-heart"></i></button>
+              <div class="product-card-footer">
+                
+                <a href="product.html" class="btn-card btn-card-detail">Детальніше</a>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-category">Боді</div>
+              <div class="product-card-name">Боді Satin Beige</div>
+              
+<div class="card-color-dots"><span class="card-color-dot" style="background:#1a1a1a"></span><span class="card-color-dot" style="background:#f5f5f5;outline:1.5px solid rgba(0,0,0,0.18)"></span><span class="card-color-dot" style="background:#f5f0eb"></span><span class="card-color-dot" style="background:#9e9e9e"></span></div>
+<div class="product-price-row"><span class="product-price product-price-sale">₴980</span><span class="product-price-old">₴1 200</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 aos-fade" style="transition-delay:0.3s">
+          <div class="product-card">
+            <div class="product-card-img">
+              <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=400&h=500&fit=crop" alt="Боді Deep V Beige"/>
+              <button class="product-card-wishlist"><i class="bi bi-heart"></i></button>
+              <div class="product-card-footer">
+                
+                <a href="product.html" class="btn-card btn-card-detail">Детальніше</a>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-category">Боді</div>
+              <div class="product-card-name">Боді Deep V Beige</div>
+              
+<div class="card-color-dots"><span class="card-color-dot" style="background:#8B1A2A"></span><span class="card-color-dot" style="background:#1a1a1a"></span><span class="card-color-dot" style="background:#f5f0eb"></span></div>
+<div class="product-price-row"><span class="product-price">₴920</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container-xl">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-logo"><span class="logo-text">SKINZ</span><span class="logo-accent">.</span></div>
+        <p class="footer-tagline">Сучасний жіночий одяг від українського бренду.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-telegram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2 offset-lg-1">
+        <h6 class="footer-heading">Каталог</h6>
+        <ul class="footer-links">
+          <li><a href="catalog.html">Боді</a></li>
+          <li><a href="catalog.html">Сукні</a></li>
+          <li><a href="catalog.html">Нижня білизна</a></li>
+          <li><a href="catalog.html">Топи</a></li>
+          <li><a href="catalog.html">Комбінезони</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Інформація</h6>
+        <ul class="footer-links">
+          <li><a href="#">Про бренд</a></li>
+          <li><a href="#">Доставка та оплата</a></li>
+          <li><a href="#">Повернення</a></li>
+          <li><a href="#">Таблиця розмірів</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="auth.html" onclick="event.preventDefault();window.location.href=location.origin+location.pathname.split('/').slice(0,location.pathname.split('/').indexOf('pages')+1).join('/')+'/auth.html'">Вхід</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6 class="footer-heading">Контакти</h6>
+        <div class="footer-contact-item"><i class="bi bi-geo-alt"></i><span>м. Київ, вул. Хрещатик, 1</span></div>
+        <div class="footer-contact-item"><i class="bi bi-telephone"></i><span>+380 50 100 20 30</span></div>
+        <div class="footer-contact-item"><i class="bi bi-envelope"></i><span>hello@skinz.com.ua</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 SKINZ. Всі права захищені.</span>
+      <div class="d-flex gap-3">
+        <a href="offer.html">Публічна оферта</a>
+        <a href="privacy.html">Конфіденційність</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Вгору"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="../js/product.js"></script>
+<script src="../js/main.js"></script>
+
+</body>
+</html>

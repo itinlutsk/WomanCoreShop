@@ -1,0 +1,79 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutAdm.cshtml";
+}
+
+<div class="admin-main">
+    <div class="admin-mobile-topbar">
+        <span class="brand">SKINZ<span>.</span></span>
+        <button class="admin-hamburger" onclick="toggleSidebar()"><i class="bi bi-list"></i></button>
+    </div>
+
+    <div class="admin-topbar">
+        <div class="admin-topbar-left">
+            <div class="topbar-page-icon"><i class="bi bi-house"></i></div>
+            <div class="admin-topbar-title">Головна</div>
+        </div>
+    </div>
+
+    <div class="admin-content">
+        <div style="margin-bottom:1.5rem">
+            <h2 style="font-size:1.375rem;font-weight:800;letter-spacing:-0.03em;margin:0 0 .25rem">Панель управління</h2>
+            <p style="color:var(--muted);font-size:.875rem;margin:0">Огляд активності сайту SKINZ</p>
+        </div>
+
+        <div class="admin-stats" style="grid-template-columns:repeat(3,minmax(140px,1fr));margin-bottom:1.75rem">
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Переглядів сьогодні</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-eye"></i></div>
+                </div>
+                <div class="admin-stat-card__value" id="dashViews">0</div>
+            </div>
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Товарів у каталозі</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-bag"></i></div>
+                </div>
+                <div class="admin-stat-card__value" id="dashProducts">0</div>
+            </div>
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Категорій</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-grid-3x3-gap"></i></div>
+                </div>
+                <div class="admin-stat-card__value" id="dashCategories">@ViewBag.CategoriesCount</div>
+            </div>
+           
+        </div>
+
+        <div class="admin-section-card">
+            <div class="admin-section-card__header">
+                <div class="admin-section-card__title">Швидкий доступ</div>
+            </div>
+            <div class="admin-section-card__body">
+                <div class="dash-quick-grid">
+                    <a href="/AdminCategory/Index" class="dash-quick-card">
+                        <div class="dash-quick-icon"><i class="bi bi-grid-3x3-gap"></i></div>
+                        <div><div class="dash-quick-label">Категорії</div><div class="dash-quick-sub">Управління категоріями</div></div>
+                    </a>
+                    <a href="admin-products.html" class="dash-quick-card">
+                        <div class="dash-quick-icon"><i class="bi bi-bag"></i></div>
+                        <div><div class="dash-quick-label">Товари</div><div class="dash-quick-sub">Каталог товарів</div></div>
+                    </a>
+                    <a href="/Admin/Banner" class="dash-quick-card">
+                        <div class="dash-quick-icon"><i class="bi bi-image"></i></div>
+                        <div><div class="dash-quick-label">Банери</div><div class="dash-quick-sub">Слайдер на головній</div></div>
+                    </a>
+                    <a href="/" target="_blank" class="dash-quick-card">
+                        <div class="dash-quick-icon"><i class="bi bi-arrow-up-right-square"></i></div>
+                        <div><div class="dash-quick-label">Відкрити сайт</div><div class="dash-quick-sub">Переглянути у новій вкладці</div></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script src="../js/admin.js"></script>
+}

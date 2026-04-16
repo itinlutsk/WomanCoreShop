@@ -1,0 +1,176 @@
+﻿@using WomanCoreShop.Models
+@model IEnumerable<CategoryEntity>
+@{
+    Layout = "~/Views/Shared/_LayoutAdm.cshtml";
+}
+
+<div class="admin-main">
+    <div class="admin-mobile-topbar">
+        <span class="brand">SKINZ<span>.</span></span>
+        <button class="admin-hamburger" onclick="toggleSidebar()"><i class="bi bi-list"></i></button>
+    </div>
+
+    <div class="admin-topbar">
+        <div class="admin-topbar-left">
+            <div class="topbar-page-icon"><i class="bi bi-grid-3x3-gap"></i></div>
+            <div class="admin-topbar-title">Категорії</div>
+        </div>
+        <div class="admin-topbar-actions">
+            <button class="admin-btn-primary" onclick="openAddModal()">
+                <i class="bi bi-plus-lg"></i> Додати категорію
+            </button>
+        </div>
+    </div>
+
+    <div class="admin-content">
+
+        <!-- STATS -->
+        <div class="admin-stats">
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Всього категорій</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-grid-3x3-gap"></i></div>
+                </div>
+                <div class="admin-stat-card__value" id="statTotal">@Model.Count()</div>
+            </div>
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Активних</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-eye"></i></div>
+                </div>
+                <div class="admin-stat-card__value" id="statActive">@Model.Where(t => t.Visible == true).Count()</div>
+            </div>
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Прихованих</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-eye-slash"></i></div>
+                </div>
+                <div class="admin-stat-card__value" id="statHidden">@Model.Where(t => t.Visible != true).Count()</div>
+            </div>
+        </div>
+
+        <!-- TABLE CARD -->
+        <div class="admin-section-card">
+            <div class="admin-section-card__header">
+                <div class="admin-section-card__title">Всі категорії</div>
+                <div class="admin-search">
+                    <i class="bi bi-search"></i>
+                    <input type="text" id="catSearch" placeholder="Пошук категорії…" oninput="renderTable()" />
+                </div>
+            </div>
+            <div style="padding:1.25rem">
+                <div class="cat-grid" id="catGrid"></div>
+                <div id="catEmptyState" class="empty-state" style="display:none">
+                    <i class="bi bi-grid-3x3-gap"></i>
+                    <p>Категорій не знайдено</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ADD / EDIT MODAL -->
+<div class="admin-modal-overlay" id="catModal">
+    <div class="admin-modal">
+
+        <div class="admin-modal-header">
+            <div>
+                <h5 id="modalTitle">Додати категорію</h5>
+                <p id="modalSubtitle">Заповніть дані нової категорії</p>
+            </div>
+            <button class="admin-modal-close" onclick="closeModal()">
+                <i class="bi bi-x"></i>
+            </button>
+        </div>
+
+        <div class="admin-modal-divider"></div>
+
+        <div class="admin-modal-body">
+
+            <input type="hidden" id="editId" />
+
+            <div style="display:grid;gap:.875rem">
+
+                <!-- NAME -->
+                <div class="admin-form-group">
+                    <label>Назва категорії *</label>
+                    <input type="text" id="fName" placeholder="Наприклад: Сукні" />
+                </div>
+
+                <!-- FILE UPLOAD -->
+                <div class="admin-form-group">
+                    <label>Зображення *</label>
+
+                    <input type="file"
+                           id="fImage"
+                           accept="image/*"
+                           onchange="previewImage(event)" />
+
+                    <img id="photoPreview"
+                         class="admin-img-preview"
+                         style="display:none"
+                         alt="preview" />
+
+                    <div style="display:flex;align-items:center;gap:.4rem;margin-top:.5rem;padding:.4rem .625rem;background:var(--bg);border-radius:7px;border:1px solid var(--border)">
+                        <i class="bi bi-image" style="color:#3E6AE1;font-size:.75rem"></i>
+                        <span style="font-size:.72rem;color:var(--muted)">
+                            Формат: <strong style="color:var(--text)">JPG / PNG</strong>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- ACTIVE -->
+                <div class="admin-form-group">
+                    <label style="display:flex;align-items:center;gap:.6rem;cursor:pointer">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="fActive" checked />
+                            <span class="toggle-slider"></span>
+                        </label>
+                        Активна (відображається на сайті)
+                    </label>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="admin-modal-footer">
+            <button class="admin-btn-secondary" onclick="closeModal()">Скасувати</button>
+            <button class="admin-btn-primary" onclick="saveCategory()">
+                <i class="bi bi-check2"></i> Зберегти
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<!-- DELETE CONFIRM MODAL -->
+<div class="admin-modal-overlay" id="deleteModal">
+    <div class="admin-modal">
+        <div class="admin-modal-header">
+            <div>
+                <h5>Видалити категорію?</h5>
+                <p>Цю дію не можна скасувати.</p>
+            </div>
+            <button class="admin-modal-close" onclick="closeDeleteModal()"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="admin-modal-divider"></div>
+        <div class="admin-modal-body">
+            <p style="color:var(--muted);font-size:.9rem">
+                Ви впевнені, що хочете видалити категорію <strong id="deleteName" style="color:var(--text)"></strong>?
+            </p>
+        </div>
+        <div class="admin-modal-footer">
+            <button class="admin-btn-secondary" onclick="closeDeleteModal()">Скасувати</button>
+            <button class="admin-btn-primary" style="background:var(--danger)" onclick="confirmDelete()">
+                <i class="bi bi-trash3"></i> Видалити
+            </button>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+    <script src="../js/admin-categories.js"></script>
+    <script src="../js/admin.js"></script>
+}

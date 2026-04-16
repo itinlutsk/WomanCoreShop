@@ -1,0 +1,67 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutAdm.cshtml";
+}
+
+
+<div class="admin-main">
+    <div class="admin-mobile-topbar">
+        <span class="brand">SKINZ<span>.</span></span>
+        <button class="admin-hamburger" onclick="toggleSidebar()"><i class="bi bi-list"></i></button>
+    </div>
+
+    <div class="admin-topbar">
+        <div class="admin-topbar-left">
+            <div class="topbar-page-icon"><i class="bi bi-image"></i></div>
+            <div class="admin-topbar-title">Банери слайдера</div>
+        </div>
+    </div>
+
+    <div class="admin-content">
+
+        <div class="admin-stats">
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Всього банерів</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-images"></i></div>
+                </div>
+                <div class="admin-stat-card__value">20</div>
+            </div>
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Змінених</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-pencil-square"></i></div>
+                </div>
+                <div class="admin-stat-card__value" id="statChanged">0</div>
+            </div>
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__top">
+                    <div class="admin-stat-card__label">Оригінальних</div>
+                    <div class="admin-stat-card__icon"><i class="bi bi-image-fill"></i></div>
+                </div>
+                <div class="admin-stat-card__value" id="statOriginal">20</div>
+            </div>
+        </div>
+
+        <div class="admin-info-box" style="margin-bottom:1.25rem">
+            <i class="bi bi-info-circle-fill" style="color:#3E6AE1;font-size:1rem;flex-shrink:0"></i>
+            <div>
+                <div style="font-weight:600;font-size:.875rem;margin-bottom:.2rem">Рекомендований розмір зображення для слайдера</div>
+                <div style="font-size:.8125rem;color:var(--muted);line-height:1.6">
+                    <strong style="color:var(--text)">1920 × 860 px</strong> — пропорція 16:9 (широкоекранна).
+                    Мінімальний розмір: <strong style="color:var(--text)">1440 × 630 px</strong>.
+                    Формат: <strong style="color:var(--text)">JPEG</strong>. Розмір файлу: до <strong style="color:var(--text)">5 МБ</strong>.
+                    Зображення має бути горизонтальним — вертикальні будуть обрізані.
+                </div>
+            </div>
+        </div>
+
+        <div id="sectionsContainer"></div>
+
+    </div>
+</div>
+
+ @section Scripts {
+    <script src="../js/admin-banners.js"></script>
+    <script src="../js/admin.js"></script>
+   
+}

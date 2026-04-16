@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <script src="../js/auth.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вхід — SKINZ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="../css/main.css" rel="stylesheet"/>
+  <link href="../css/components.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container-xl">
+    <a class="navbar-brand d-flex align-items-center gap-1" href="../index.html">
+      <span class="logo-text">SKINZ</span><span class="logo-accent">.</span>
+    </a>
+    <!-- Мобільна панель: тема + обране + X/меню -->
+    <div class="d-flex d-lg-none align-items-center gap-1 ms-auto">
+      <button class="nav-icon-btn theme-toggle-btn" id="themeToggleMob" aria-label="Змінити тему" title="Змінити тему"><i class="bi bi-sun"></i></button>
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-expanded="false">
+        <i class="bi bi-list nav-hamburger-icon"></i>
+        <i class="bi bi-x-lg nav-close-icon"></i>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Головна</a></li>
+        <li class="nav-item"><a class="nav-link" href="categories.html">Категорії</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+      </ul>
+      <div class="d-none d-lg-flex align-items-center gap-2">
+        <button id="themeToggle" class="nav-icon-btn theme-toggle-btn" title="Змінити тему" aria-label="Змінити тему"><i class="bi bi-sun"></i></button>
+        <a href="auth.html" class="nav-icon-btn" title="Вхід"><i class="bi bi-person"></i></a>
+        <a href="#" class="nav-icon-btn"><i class="bi bi-search"></i></a>
+        <a href="wishlist.html" class="nav-icon-btn"><i class="bi bi-heart"></i></a>
+        <a href="cart.html" class="nav-icon-btn position-relative">
+          <i class="bi bi-bag"></i><span class="cart-badge">0</span>
+        </a>
+      </div>
+      <div class="d-flex d-lg-none align-items-center gap-3 py-3 mt-1" style="border-top:1px solid var(--color-border)">
+        <a href="auth.html" class="nav-icon-btn" title="Вхід"><i class="bi bi-person"></i></a>
+        <a href="#" class="nav-icon-btn" title="Пошук"><i class="bi bi-search"></i></a>
+        <a href="cart.html" class="nav-icon-btn position-relative" title="Кошик"><i class="bi bi-bag"></i><span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-header">
+  <div class="container-xl">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="../index.html">Головна</a></li>
+        <li class="breadcrumb-item active" id="breadcrumbCurrent">Вхід</li>
+      </ol>
+    </nav>
+    <h1 class="page-header-title">Вхід до акаунту</h1>
+    <p class="page-header-desc">Доступ до замовлень, вибраного та персональних пропозицій</p>
+  </div>
+</div>
+
+<!-- AUTH SECTION -->
+<section class="section-sm">
+  <div class="container-xl">
+    <div class="row justify-content-center">
+      <div class="col-12 col-sm-10 col-md-8 col-lg-5 col-xl-4">
+
+        <!-- LOGIN FORM -->
+        <div id="formLogin">
+          <h1 class="h4 mb-1">Увійдіть до акаунту</h1>
+          <p class="text-muted-custom text-small mb-4">Доступ до замовлень, вибраного та знижок</p>
+
+          <form onsubmit="handleLogin(event)">
+            <!-- Email -->
+            <div class="mb-3">
+              <label class="filter-title mb-2" style="display:block;">Email</label>
+              <div class="position-relative">
+                <i class="bi bi-envelope position-absolute" style="left:0.875rem;top:50%;transform:translateY(-50%);color:var(--color-text-muted);font-size:0.9rem;pointer-events:none;"></i>
+                <input type="email" class="filter-input w-100" id="loginEmail" placeholder="your@email.com" required
+                  style="padding-left:2.5rem;">
+              </div>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <label class="filter-title mb-0">Пароль</label>
+                <a href="#" class="text-xs text-muted-custom" style="transition:color var(--transition);" onmouseover="this.style.color='var(--color-accent)'" onmouseout="this.style.color=''">Забули пароль?</a>
+              </div>
+              <div class="position-relative">
+                <i class="bi bi-lock position-absolute" style="left:0.875rem;top:50%;transform:translateY(-50%);color:var(--color-text-muted);font-size:0.9rem;pointer-events:none;"></i>
+                <input type="password" class="filter-input w-100" id="loginPassword" placeholder="••••••••" required
+                  style="padding-left:2.5rem;padding-right:2.75rem;">
+                <button type="button" onclick="togglePass('loginPassword','eyeLogin')"
+                  style="position:absolute;right:0.875rem;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--color-text-muted);cursor:pointer;padding:0;font-size:0.95rem;">
+                  <i class="bi bi-eye" id="eyeLogin"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Remember -->
+            <div class="d-flex align-items-center gap-2 mb-4">
+              <input type="checkbox" id="rememberMe" style="width:16px;height:16px;accent-color:var(--color-accent);cursor:pointer;">
+              <label for="rememberMe" class="text-small text-muted-custom" style="cursor:pointer;">Запам'ятати мене</label>
+            </div>
+
+            <!-- Error msg -->
+            <div id="loginError" class="text-xs mb-3" style="color:var(--color-danger);display:none;">
+              <i class="bi bi-exclamation-circle me-1"></i><span id="loginErrorText"></span>
+            </div>
+
+            <button type="submit" class="btn-accent w-100 justify-content-center" style="display:flex;padding:0.875rem;">
+              Увійти <i class="bi bi-arrow-right ms-2"></i>
+            </button>
+          </form>
+
+        </div>
+
+        <!-- SUCCESS STATE -->
+        <div id="formSuccess" class="text-center py-4" style="display:none;">
+          <div class="benefit-icon mx-auto mb-3" style="width:64px;height:64px;font-size:1.75rem;">
+            <i class="bi bi-check-lg" style="color:var(--color-success);"></i>
+          </div>
+          <h2 class="h4 mb-2" id="successTitle">Вітаємо!</h2>
+          <p class="text-muted-custom text-small mb-4" id="successDesc">Ви успішно увійшли до акаунту.</p>
+          <a href="../index.html" class="btn-accent d-inline-flex align-items-center gap-2" style="padding:0.875rem 2rem;">
+            На головну <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container-xl">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-logo"><span class="logo-text">SKINZ</span><span class="logo-accent">.</span></div>
+        <p class="footer-tagline">Сучасний жіночий одяг від українського бренду.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-telegram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2 offset-lg-1">
+        <h6 class="footer-heading">Каталог</h6>
+        <ul class="footer-links">
+          <li><a href="catalog.html">Боді</a></li>
+          <li><a href="catalog.html">Сукні</a></li>
+          <li><a href="catalog.html">Нижня білизна</a></li>
+          <li><a href="catalog.html">Топи</a></li>
+          <li><a href="catalog.html">Комбінезони</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Інформація</h6>
+        <ul class="footer-links">
+          <li><a href="#">Про бренд</a></li>
+          <li><a href="#">Доставка та оплата</a></li>
+          <li><a href="#">Повернення</a></li>
+          <li><a href="#">Таблиця розмірів</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="auth.html" onclick="event.preventDefault();window.location.href=location.origin+location.pathname.split('/').slice(0,location.pathname.split('/').indexOf('pages')+1).join('/')+'/auth.html'">Вхід</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6 class="footer-heading">Контакти</h6>
+        <div class="footer-contact-item"><i class="bi bi-geo-alt"></i><span>м. Київ, вул. Хрещатик, 1</span></div>
+        <div class="footer-contact-item"><i class="bi bi-telephone"></i><span>+380 50 100 20 30</span></div>
+        <div class="footer-contact-item"><i class="bi bi-envelope"></i><span>hello@skinz.com.ua</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 SKINZ. Всі права захищені.</span>
+      <div class="d-flex gap-3">
+        <a href="offer.html">Публічна оферта</a>
+        <a href="privacy.html">Конфіденційність</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Вгору"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+
+</body>
+</html>

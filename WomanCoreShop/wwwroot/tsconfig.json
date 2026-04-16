@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext", "DOM"],
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "strict": false
+  },
+  "include": ["vite.config.*", "src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

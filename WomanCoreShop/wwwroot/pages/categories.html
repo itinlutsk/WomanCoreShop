@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <script src="../js/categories.js"></script>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Категорії — SKINZ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="../css/main.css" rel="stylesheet"/>
+  <link href="../css/components.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container-xl">
+    <a class="navbar-brand d-flex align-items-center gap-1" href="../index.html">
+      <span class="logo-text">SKINZ</span><span class="logo-accent">.</span>
+    </a>
+    <!-- Мобільна панель: тема + обране + X/меню -->
+    <div class="d-flex d-lg-none align-items-center gap-1 ms-auto">
+      <button class="nav-icon-btn theme-toggle-btn" id="themeToggleMob" aria-label="Змінити тему" title="Змінити тему"><i class="bi bi-sun"></i></button>
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-expanded="false">
+        <i class="bi bi-list nav-hamburger-icon"></i>
+        <i class="bi bi-x-lg nav-close-icon"></i>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Головна</a></li>
+        <li class="nav-item"><a class="nav-link active" href="categories.html">Категорії</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+      </ul>
+      <div class="d-none d-lg-flex align-items-center gap-2">
+        <button id="themeToggle" class="nav-icon-btn theme-toggle-btn" title="Змінити тему" aria-label="Змінити тему"><i class="bi bi-sun"></i></button>
+        <a href="auth.html" class="nav-icon-btn" title="Вхід"><i class="bi bi-person"></i></a>
+        <a href="#" class="nav-icon-btn"><i class="bi bi-search"></i></a>
+        <a href="wishlist.html" class="nav-icon-btn"><i class="bi bi-heart"></i></a>
+        <a href="cart.html" class="nav-icon-btn position-relative"><i class="bi bi-bag"></i><span class="cart-badge">0</span></a>
+      </div>
+      <div class="d-flex d-lg-none align-items-center gap-3 py-3 mt-1" style="border-top:1px solid var(--color-border)">
+        <a href="auth.html" class="nav-icon-btn" title="Вхід"><i class="bi bi-person"></i></a>
+        <a href="#" class="nav-icon-btn" title="Пошук"><i class="bi bi-search"></i></a>
+        <a href="cart.html" class="nav-icon-btn position-relative" title="Кошик"><i class="bi bi-bag"></i><span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container-xl">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="../index.html">Головна</a></li>
+        <li class="breadcrumb-item active">Категорії</li>
+      </ol>
+    </nav>
+    <h1 class="page-header-title">Всі категорії</h1>
+    <p class="page-header-desc">Знайдіть своє ідеальне вбрання серед більш ніж 200 моделей</p>
+  </div>
+</div>
+
+<!-- CATEGORIES GRID -->
+<section class="section">
+  <div class="container-xl">
+    <div class="text-center mb-5">
+      <p class="section-eyebrow">Колекція</p>
+      <h2 class="section-title">Одяг для кожного моменту</h2>
+    </div>
+    <div class="row g-3">
+
+      <!-- 1. Боді -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/bodysuit.png" alt="Боді"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Боді</div>
+            <div class="category-card-count">48 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 2. Сукні -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.04s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/dress.png" alt="Сукні"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Сукні</div>
+            <div class="category-card-count">62 моделі</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 3. Спідниці -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.08s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/skirt.png" alt="Спідниці"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Спідниці</div>
+            <div class="category-card-count">24 моделі</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 4. Блузки -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.12s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/blouse.png" alt="Блузки"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Блузки</div>
+            <div class="category-card-count">38 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 5. Топи -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.16s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/top.png" alt="Топи"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Топи</div>
+            <div class="category-card-count">41 модель</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 6. Сорочки -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.20s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/shirt.png" alt="Сорочки"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Сорочки</div>
+            <div class="category-card-count">29 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 7. Светри -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.24s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/sweater.png" alt="Светри"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Светри та джемпери</div>
+            <div class="category-card-count">31 модель</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 8. Кардигани -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.28s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/cardigan.png" alt="Кардигани"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Кардигани</div>
+            <div class="category-card-count">22 моделі</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 9. Комбінезони -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.32s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/jumpsuit.png" alt="Комбінезони"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Комбінезони</div>
+            <div class="category-card-count">27 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 10. Штани -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.36s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/trousers.png" alt="Штани"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Штани та брюки</div>
+            <div class="category-card-count">44 моделі</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 11. Джинси -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.40s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/jeans.png" alt="Джинси"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Джинси</div>
+            <div class="category-card-count">36 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 12. Шорти -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.44s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/shorts.png" alt="Шорти"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Шорти</div>
+            <div class="category-card-count">33 моделі</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 13. Куртки -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.48s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/jacket.png" alt="Куртки"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Куртки та жакети</div>
+            <div class="category-card-count">51 модель</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 14. Пальто -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.52s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/coat.png" alt="Пальто"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Пальто</div>
+            <div class="category-card-count">28 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 15. Нижня білизна -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.56s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/lingerie.png" alt="Нижня білизна"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Нижня білизна</div>
+            <div class="category-card-count">35 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 16. Піжами -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.60s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/pajamas.png" alt="Піжами"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Піжами та домашній одяг</div>
+            <div class="category-card-count">19 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 17. Купальники -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.64s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/swimwear.png" alt="Купальники"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Купальники</div>
+            <div class="category-card-count">17 моделей</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+      <!-- 18. Спортивний одяг -->
+      <div class="col-6 col-md-4 col-lg-3 aos-fade" style="transition-delay:0.68s">
+        <a href="catalog.html" class="category-card">
+          <div class="category-card-img"><img src="../images/categories/activewear.png" alt="Спортивний одяг"/></div>
+          <div class="category-card-overlay"></div>
+          <div class="category-card-body">
+            <div class="category-card-name">Спортивний одяг</div>
+            <div class="category-card-count">23 моделі</div>
+          </div>
+          <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SIZE GUIDE -->
+<section class="section bg-surface">
+  <div class="container-xl">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5 aos-fade">
+        <p class="section-eyebrow">Розміри</p>
+        <h2 class="section-title">Ідеальна посадка для кожної</h2>
+        <p style="color:var(--color-text-muted);line-height:1.7">
+          Усі наші вироби шиються в розмірах XS–XL. Детальна таблиця вимірів допоможе обрати ідеальний розмір без примірки.
+        </p>
+        <div class="d-flex flex-wrap gap-2 mt-3">
+          <div class="size-pill">XS</div>
+          <div class="size-pill">S</div>
+          <div class="size-pill">M</div>
+          <div class="size-pill">L</div>
+          <div class="size-pill">XL</div>
+        </div>
+        <a href="catalog.html" class="btn-accent mt-4 d-inline-flex align-items-center gap-2" style="padding:0.75rem 2rem;border-radius:6px">
+          Перейти до каталогу <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+      <div class="col-lg-7 aos-fade" style="transition-delay:0.2s">
+        <div class="table-responsive">
+          <table class="size-table">
+            <thead>
+              <tr><th>Розмір</th><th>Груди, см</th><th>Талія, см</th><th>Стегна, см</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>XS</td><td>80–84</td><td>60–64</td><td>86–90</td></tr>
+              <tr><td>S</td><td>84–88</td><td>64–68</td><td>90–94</td></tr>
+              <tr><td>M</td><td>88–92</td><td>68–72</td><td>94–98</td></tr>
+              <tr><td>L</td><td>92–96</td><td>72–76</td><td>98–102</td></tr>
+              <tr><td>XL</td><td>96–100</td><td>76–80</td><td>102–106</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container-xl">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-logo"><span class="logo-text">SKINZ</span><span class="logo-accent">.</span></div>
+        <p class="footer-tagline">Сучасний жіночий одяг від українського бренду.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-telegram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2 offset-lg-1">
+        <h6 class="footer-heading">Каталог</h6>
+        <ul class="footer-links">
+          <li><a href="catalog.html">Боді</a></li>
+          <li><a href="catalog.html">Сукні</a></li>
+          <li><a href="catalog.html">Нижня білизна</a></li>
+          <li><a href="catalog.html">Топи</a></li>
+          <li><a href="catalog.html">Комбінезони</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Інформація</h6>
+        <ul class="footer-links">
+          <li><a href="#">Про бренд</a></li>
+          <li><a href="#">Доставка та оплата</a></li>
+          <li><a href="#">Повернення</a></li>
+          <li><a href="#">Таблиця розмірів</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="auth.html" onclick="event.preventDefault();window.location.href=location.origin+location.pathname.split('/').slice(0,location.pathname.split('/').indexOf('pages')+1).join('/')+'/auth.html'">Вхід</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6 class="footer-heading">Контакти</h6>
+        <div class="footer-contact-item"><i class="bi bi-geo-alt"></i><span>м. Київ, вул. Хрещатик, 1</span></div>
+        <div class="footer-contact-item"><i class="bi bi-telephone"></i><span>+380 50 100 20 30</span></div>
+        <div class="footer-contact-item"><i class="bi bi-envelope"></i><span>hello@skinz.com.ua</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 SKINZ. Всі права захищені.</span>
+      <div class="d-flex gap-3">
+        <a href="offer.html">Публічна оферта</a>
+        <a href="privacy.html">Конфіденційність</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Вгору"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

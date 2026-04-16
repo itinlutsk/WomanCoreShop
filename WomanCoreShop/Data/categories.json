@@ -1,0 +1,110 @@
+[
+  {
+    "id": "c1a1f1b1-0001-4000-8000-000000000001",
+    "name": "\u0411\u043E\u0434\u0456",
+    "visible": false,
+    "image": "/images/categories/bodysuit.png"
+  },
+  {
+    "id": "c1a1f1b1-0002-4000-8000-000000000002",
+    "name": "\u0421\u0443\u043A\u043D\u0456",
+    "visible": true,
+    "image": "/images/categories/dress.png"
+  },
+  {
+    "id": "c1a1f1b1-0003-4000-8000-000000000003",
+    "name": "\u0421\u043F\u0456\u0434\u043D\u0438\u0446\u0456",
+    "visible": true,
+    "image": "/images/categories/skirt.png"
+  },
+  {
+    "id": "c1a1f1b1-0004-4000-8000-000000000004",
+    "name": "\u0411\u043B\u0443\u0437\u043A\u0438",
+    "visible": true,
+    "image": "/images/categories/blouse.png"
+  },
+  {
+    "id": "c1a1f1b1-0005-4000-8000-000000000005",
+    "name": "\u0422\u043E\u043F\u0438",
+    "visible": true,
+    "image": "/images/categories/top.png"
+  },
+  {
+    "id": "c1a1f1b1-0006-4000-8000-000000000006",
+    "name": "\u0421\u043E\u0440\u043E\u0447\u043A\u0438",
+    "visible": true,
+    "image": "/images/categories/shirt.png"
+  },
+  {
+    "id": "c1a1f1b1-0007-4000-8000-000000000007",
+    "name": "\u0421\u0432\u0435\u0442\u0440\u0438 \u0442\u0430 \u0434\u0436\u0435\u043C\u043F\u0435\u0440\u0438",
+    "visible": true,
+    "image": "/images/categories/sweater.png"
+  },
+  {
+    "id": "c1a1f1b1-0008-4000-8000-000000000008",
+    "name": "\u041A\u0430\u0440\u0434\u0438\u0433\u0430\u043D\u0438",
+    "visible": true,
+    "image": "/images/categories/cardigan.png"
+  },
+  {
+    "id": "c1a1f1b1-0009-4000-8000-000000000009",
+    "name": "\u041A\u043E\u043C\u0431\u0456\u043D\u0435\u0437\u043E\u043D\u0438",
+    "visible": false,
+    "image": "/images/categories/jumpsuit.png"
+  },
+  {
+    "id": "c1a1f1b1-0010-4000-8000-000000000010",
+    "name": "\u0428\u0442\u0430\u043D\u0438 \u0442\u0430 \u0431\u0440\u044E\u043A\u0438",
+    "visible": false,
+    "image": "/images/categories/trousers.png"
+  },
+  {
+    "id": "c1a1f1b1-0011-4000-8000-000000000011",
+    "name": "\u0414\u0436\u0438\u043D\u0441\u0438",
+    "visible": true,
+    "image": "/images/categories/jeans.png"
+  },
+  {
+    "id": "c1a1f1b1-0012-4000-8000-000000000012",
+    "name": "\u0428\u043E\u0440\u0442\u0438",
+    "visible": true,
+    "image": "/images/categories/shorts.png"
+  },
+  {
+    "id": "c1a1f1b1-0013-4000-8000-000000000013",
+    "name": "\u041A\u0443\u0440\u0442\u043A\u0438 \u0442\u0430 \u0436\u0430\u043A\u0435\u0442\u0438",
+    "visible": true,
+    "image": "/images/categories/jacket.png"
+  },
+  {
+    "id": "c1a1f1b1-0014-4000-8000-000000000014",
+    "name": "\u041F\u0430\u043B\u044C\u0442\u043E",
+    "visible": true,
+    "image": "/images/categories/coat.png"
+  },
+  {
+    "id": "c1a1f1b1-0015-4000-8000-000000000015",
+    "name": "\u041D\u0438\u0436\u043D\u044F \u0431\u0456\u043B\u0438\u0437\u043D\u0430",
+    "visible": true,
+    "image": "/images/categories/lingerie.png"
+  },
+  {
+    "id": "c1a1f1b1-0016-4000-8000-000000000016",
+    "name": "\u041F\u0456\u0436\u0430\u043C\u0438 \u0442\u0430 \u0434\u043E\u043C\u0430\u0448\u043D\u0456\u0439 \u043E\u0434\u044F\u0433",
+    "visible": true,
+    "image": "/images/categories/pajamas.png"
+  },
+  {
+    "id": "c1a1f1b1-0017-4000-8000-000000000017",
+    "name": "\u041A\u0443\u043F\u0430\u043B\u044C\u043D\u0438\u043A\u0438",
+    "visible": true,
+    "image": "/images/categories/swimwear.png"
+  },
+  {
+    "id": "c1a1f1b1-0018-4000-8000-000000000018",
+    "name": "\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u0438\u0439 \u043E\u0434\u044F\u0433",
+    "visible": false,
+    "image": "/images/categories/activewear.png"
+  }
+]

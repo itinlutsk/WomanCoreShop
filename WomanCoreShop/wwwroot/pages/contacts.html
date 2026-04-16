@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <script src="../js/contacts.js"></script>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакти — SKINZ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="../css/main.css" rel="stylesheet"/>
+  <link href="../css/components.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container-xl">
+    <a class="navbar-brand d-flex align-items-center gap-1" href="../index.html">
+      <span class="logo-text">SKINZ</span><span class="logo-accent">.</span>
+    </a>
+    <div class="d-flex d-lg-none align-items-center gap-1 ms-auto">
+      <button class="nav-icon-btn theme-toggle-btn" id="themeToggleMob" aria-label="Змінити тему"><i class="bi bi-sun"></i></button>
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-expanded="false">
+        <i class="bi bi-list nav-hamburger-icon"></i>
+        <i class="bi bi-x-lg nav-close-icon"></i>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Головна</a></li>
+        <li class="nav-item"><a class="nav-link" href="categories.html">Категорії</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contacts.html">Контакти</a></li>
+      </ul>
+      <div class="d-none d-lg-flex align-items-center gap-2">
+        <button id="themeToggle" class="nav-icon-btn theme-toggle-btn" title="Змінити тему" aria-label="Змінити тему"><i class="bi bi-sun"></i></button>
+        <a href="auth.html" class="nav-icon-btn" title="Вхід"><i class="bi bi-person"></i></a>
+        <a href="#" class="nav-icon-btn"><i class="bi bi-search"></i></a>
+        <a href="wishlist.html" class="nav-icon-btn"><i class="bi bi-heart"></i></a>
+        <a href="cart.html" class="nav-icon-btn position-relative"><i class="bi bi-bag"></i><span class="cart-badge">0</span></a>
+      </div>
+      <div class="d-flex d-lg-none align-items-center gap-3 py-3 mt-1" style="border-top:1px solid var(--color-border)">
+        <a href="auth.html" class="nav-icon-btn" title="Вхід"><i class="bi bi-person"></i></a>
+        <a href="#" class="nav-icon-btn" title="Пошук"><i class="bi bi-search"></i></a>
+        <a href="cart.html" class="nav-icon-btn position-relative" title="Кошик"><i class="bi bi-bag"></i><span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container-xl">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="../index.html">Головна</a></li>
+        <li class="breadcrumb-item active">Контакти</li>
+      </ol>
+    </nav>
+    <h1 class="page-header-title">Контакти</h1>
+    <p class="page-header-desc">Ми завжди на зв'язку — оберіть зручний спосіб</p>
+  </div>
+</div>
+
+<!-- CONTACT CHANNEL CARDS -->
+<section class="section">
+  <div class="container-xl">
+    <div class="row g-4">
+
+      <!-- PHONE -->
+      <div class="col-md-6 col-lg-3">
+        <div class="ccontact-channel-card">
+          <div class="ccontact-channel-icon">
+            <i class="bi bi-telephone-fill"></i>
+          </div>
+          <div class="ccontact-channel-label">Телефон</div>
+          <div class="ccontact-channel-values">
+            <a href="tel:+380501002030">+380 50 100 20 30</a>
+            <a href="tel:+380672003040">+380 67 200 30 40</a>
+          </div>
+          <a href="tel:+380501002030" class="ccontact-channel-btn">
+            <i class="bi bi-telephone"></i> Зателефонувати
+          </a>
+        </div>
+      </div>
+
+      <!-- EMAIL -->
+      <div class="col-md-6 col-lg-3">
+        <div class="ccontact-channel-card">
+          <div class="ccontact-channel-icon">
+            <i class="bi bi-envelope-fill"></i>
+          </div>
+          <div class="ccontact-channel-label">Електронна пошта</div>
+          <div class="ccontact-channel-values">
+            <a href="mailto:hello@skinz.com.ua">hello@skinz.com.ua</a>
+          </div>
+          <a href="mailto:hello@skinz.com.ua" class="ccontact-channel-btn">
+            <i class="bi bi-envelope"></i> Написати листа
+          </a>
+        </div>
+      </div>
+
+      <!-- TELEGRAM -->
+      <div class="col-md-6 col-lg-3">
+        <div class="ccontact-channel-card">
+          <div class="ccontact-channel-icon">
+            <i class="bi bi-telegram"></i>
+          </div>
+          <div class="ccontact-channel-label">Telegram</div>
+          <div class="ccontact-channel-values">
+            <a href="#">@skinz_ua</a>
+          </div>
+          <a href="#" class="ccontact-channel-btn">
+            <i class="bi bi-telegram"></i> Написати у Telegram
+          </a>
+        </div>
+      </div>
+
+      <!-- INSTAGRAM -->
+      <div class="col-md-6 col-lg-3">
+        <div class="ccontact-channel-card">
+          <div class="ccontact-channel-icon">
+            <i class="bi bi-instagram"></i>
+          </div>
+          <div class="ccontact-channel-label">Instagram</div>
+          <div class="ccontact-channel-values">
+            <a href="#">@skinz.com.ua</a>
+          </div>
+          <a href="#" class="ccontact-channel-btn">
+            <i class="bi bi-instagram"></i> Перейти в Instagram
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ADDRESS + HOURS + MAP -->
+<section class="section" style="padding-top:0">
+  <div class="container-xl">
+    <div class="row g-4 align-items-stretch">
+
+      <!-- LEFT: ADDRESS + HOURS -->
+      <div class="col-lg-4 d-flex flex-column gap-4">
+
+        <div class="ccontact-info-block">
+          <div class="ccontact-info-block__header">
+            <span class="ccontact-info-block__icon"><i class="bi bi-geo-alt-fill"></i></span>
+            <span class="ccontact-info-block__title">Шоурум</span>
+          </div>
+          <div class="ccontact-info-block__body">
+            <p>м. Київ, вул. Хрещатик, 1<br/>2-й поверх, зала 12</p>
+            <a href="https://maps.google.com" target="_blank" class="ccontact-info-link">
+              <i class="bi bi-map"></i> Прокласти маршрут
+            </a>
+          </div>
+        </div>
+
+        <div class="ccontact-info-block">
+          <div class="ccontact-info-block__header">
+            <span class="ccontact-info-block__icon"><i class="bi bi-clock-fill"></i></span>
+            <span class="ccontact-info-block__title">Графік роботи</span>
+          </div>
+          <div class="ccontact-info-block__body">
+            <div class="ccontact-hours">
+              <div class="ccontact-hours__row">
+                <span class="ccontact-hours__days">Пн – Пт</span>
+                <span class="ccontact-hours__time">9:00 – 19:00</span>
+              </div>
+              <div class="ccontact-hours__row">
+                <span class="ccontact-hours__days">Субота</span>
+                <span class="ccontact-hours__time">10:00 – 17:00</span>
+              </div>
+              <div class="ccontact-hours__row">
+                <span class="ccontact-hours__days">Неділя</span>
+                <span class="ccontact-hours__time ccontact-hours__closed">Вихідний</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="ccontact-info-block">
+          <div class="ccontact-info-block__header">
+            <span class="ccontact-info-block__icon"><i class="bi bi-share-fill"></i></span>
+            <span class="ccontact-info-block__title">Ми в соцмережах</span>
+          </div>
+          <div class="ccontact-info-block__body">
+            <div class="d-flex flex-wrap gap-2 mt-1">
+              <a href="#" class="ccontact-social-pill"><i class="bi bi-instagram"></i> Instagram</a>
+              <a href="#" class="ccontact-social-pill"><i class="bi bi-tiktok"></i> TikTok</a>
+              <a href="#" class="ccontact-social-pill"><i class="bi bi-telegram"></i> Telegram</a>
+              <a href="#" class="ccontact-social-pill"><i class="bi bi-facebook"></i> Facebook</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: MAP -->
+      <div class="col-lg-8">
+        <div class="ccontact-map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.6348553688!2d30.5191!3d50.4501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf4e784a0a71%3A0x2e9f5e48ed87ca3a!2z0KXRgNC10YnQsNGC0LjQuiDQmtC40ZfQsg!5e0!3m2!1suk!2sua!4v1700000000000!5m2!1suk!2sua"
+            width="100%"
+            height="100%"
+            style="border:0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="SKINZ на карті">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section bg-surface">
+  <div class="container-xl">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="text-center mb-5">
+          <p class="section-eyebrow">Підтримка</p>
+          <h2 class="section-title">Часті запитання</h2>
+        </div>
+        <div class="accordion faq-accordion" id="faqAccordion">
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                Як обрати правильний розмір?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                На кожній сторінці товару є таблиця розмірів із детальними вимірами (груди, талія, стегна). Рекомендуємо виміряти себе та порівняти з таблицею. Якщо ваші виміри між розмірами — беріть більший для зручності.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                Яка вартість та строки доставки?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Доставка Новою Поштою: 1–2 робочі дні по всій Україні. Вартість — від ₴60. При замовленні від ₴1 500 — безкоштовна доставка. Самовивіз із шоуруму в Києві — безкоштовно.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                Як повернути або обміняти товар?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Ми приймаємо повернення протягом 14 днів з моменту отримання. Товар має бути в оригінальній упаковці, з бирками, без слідів носіння. Нижня білизна поверненню не підлягає (за санітарними нормами). Для оформлення напишіть нам на email або у месенджер.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                Чи є у вас шоурум і примірочна?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Так! Наш шоурум знаходиться в Києві на вул. Хрещатик, 1 (2-й поверх). Ви можете приміряти будь-який товар із наявного асортименту. Графік роботи: Пн–Пт 9:00–19:00, Сб 10:00–17:00. Запис не потрібен.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                Чи можна замовити оптом?
+              </button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Так, ми співпрацюємо з магазинами та бутиками. Мінімальне замовлення від 10 одиниць. Для отримання оптового прайсу напишіть нам на hello@skinz.com.ua або зателефонуйте.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container-xl">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-logo"><span class="logo-text">SKINZ</span><span class="logo-accent">.</span></div>
+        <p class="footer-tagline">Сучасний жіночий одяг від українського бренду.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-telegram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2 offset-lg-1">
+        <h6 class="footer-heading">Каталог</h6>
+        <ul class="footer-links">
+          <li><a href="catalog.html">Боді</a></li>
+          <li><a href="catalog.html">Сукні</a></li>
+          <li><a href="catalog.html">Нижня білизна</a></li>
+          <li><a href="catalog.html">Топи</a></li>
+          <li><a href="catalog.html">Комбінезони</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h6 class="footer-heading">Інформація</h6>
+        <ul class="footer-links">
+          <li><a href="#">Про бренд</a></li>
+          <li><a href="#">Доставка та оплата</a></li>
+          <li><a href="#">Повернення</a></li>
+          <li><a href="#">Таблиця розмірів</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="auth.html">Вхід</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6 class="footer-heading">Контакти</h6>
+        <div class="footer-contact-item"><i class="bi bi-geo-alt"></i><span>м. Київ, вул. Хрещатик, 1</span></div>
+        <div class="footer-contact-item"><i class="bi bi-telephone"></i><span>+380 50 100 20 30</span></div>
+        <div class="footer-contact-item"><i class="bi bi-envelope"></i><span>hello@skinz.com.ua</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 SKINZ. Всі права захищені.</span>
+      <div class="d-flex gap-3">
+        <a href="offer.html">Публічна оферта</a>
+        <a href="privacy.html">Конфіденційність</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Вгору"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

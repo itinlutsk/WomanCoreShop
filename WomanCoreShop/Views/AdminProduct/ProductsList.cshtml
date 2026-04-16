@@ -1,0 +1,121 @@
+﻿@using WomanCoreShop.Models
+@model List<ProductEntity>
+
+@{
+    Layout = "~/Views/Shared/_LayoutAdm.cshtml";
+}
+
+<div class="admin-main">
+
+    <div class="admin-topbar">
+        <div class="admin-topbar-left">
+            <div class="topbar-page-icon"><i class="bi bi-bag"></i></div>
+            <div class="admin-topbar-title">Товари</div>
+        </div>
+
+        <div class="admin-topbar-actions">
+            <a asp-controller="AdminProduct" asp-action="AddProduct" class="admin-btn-primary">
+                <i class="bi bi-plus-lg"></i> Додати товар
+            </a>
+        </div>
+    </div>
+
+    <div class="admin-content">
+
+        <!-- STATS -->
+        <div class="admin-stats">
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__label">Всього</div>
+                <div class="admin-stat-card__value">@Model.Count</div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__label">Активні</div>
+                <div class="admin-stat-card__value">@Model.Count(x => x.Visible)</div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__label">Приховані</div>
+                <div class="admin-stat-card__value">@Model.Count(x => !x.Visible)</div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-card__label">Варіанти</div>
+                <div class="admin-stat-card__value">
+                    @Model.Sum(x => x.Variants != null ? x.Variants.Count : 0)
+                </div>
+            </div>
+        </div>
+
+        <!-- TABLE -->
+        <div class="admin-section-card">
+
+            <div class="admin-section-card__header">
+                <div class="admin-section-card__title">Всі товари</div>
+            </div>
+
+            <div style="overflow-x:auto">
+                <table class="prod-table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Товар</th>
+                            <th>Артикул</th>
+                            <th>Ціна</th>
+                            <th>Кольори</th>
+                            <th>Розміри</th>
+                            <th>Категорія</th>
+                            <th>Активний</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="prodTbody"></tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- DELETE MODAL -->
+<div class="admin-modal-overlay" id="deleteModal" style="display:none">
+    <div class="admin-modal">
+        <div class="admin-modal-header">
+            <h5>Видалити товар?</h5>
+            <button onclick="closeDeleteModal()">✖</button>
+        </div>
+
+        <div class="admin-modal-body">
+            <p>Видалити <strong id="deleteName"></strong>?</p>
+        </div>
+
+        <div class="admin-modal-footer">
+            <button onclick="closeDeleteModal()">Скасувати</button>
+            <button onclick="confirmDelete()">Видалити</button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+    let deleteId = "";
+
+    function openDeleteModal(id, name) {
+        deleteId = id;
+        document.getElementById("deleteName").innerText = name;
+        document.getElementById("deleteModal").style.display = "flex";
+    }
+
+    function closeDeleteModal() {
+        document.getElementById("deleteModal").style.display = "none";
+    }
+
+    function confirmDelete() {
+        window.location.href = '/AdminProduct/Delete/' + deleteId;
+    }
+    </script>
+        <script src="../js/admin.js"></script>
+    <script src="../js/admin-products.js"></script>
+
+}

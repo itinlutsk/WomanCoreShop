@@ -1,0 +1,305 @@
+﻿@using WomanCoreShop.Models
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section HeadContent
+{
+    <title>SKINZ — Жіночий одяг</title>
+    <meta name="description" content="Боді, сукні, топи, нижня білизна та комбінезони. Сучасний жіночий одяг від українського бренду SKINZ." />
+
+}
+
+<!-- HERO SLIDER -->
+<section class="hero-slider-section">
+    <div class="swiper hero-swiper" id="heroSwiper">
+        <div class="swiper-wrapper" id="heroSwiperWrapper">
+            <!-- Slides inserted by seasonalSlider() below -->
+        </div>
+        <div class="swiper-button-prev hero-swiper-prev"></div>
+        <div class="swiper-button-next hero-swiper-next"></div>
+        <div class="swiper-pagination hero-swiper-pagination"></div>
+    </div>
+
+</section>
+
+<!-- CATEGORIES -->
+<section class="section">
+    <div class="container-xl">
+        <div class="d-flex align-items-end justify-content-between mb-4 flex-wrap gap-3">
+            <div>
+                <p class="section-eyebrow">Колекція</p>
+                <h2 class="section-title mb-0">Популярні категорії</h2>
+            </div>
+            <a href="pages/categories.html" class="btn-outline-accent" style="padding:0.6rem 1.5rem;font-size:0.875rem;">
+                Всі категорії <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+        @{
+            var categories = ViewBag.Categories as List<CategoryEntity>;
+        }
+
+        <div class="row g-3">
+            @if (categories != null)
+            {
+                for (int i = 0; i < categories.Count; i++)
+                {
+                    var category = categories[i];
+                    var delay = i * 0.1;
+
+                    <div class="col-6 col-lg-4 aos-fade" style="transition-delay:@($"{delay}s")">
+                        <a href="/catalog/@category.Id" class="category-card">
+
+                            <div class="category-card-img">
+                                <img src="@category.Image" alt="@category.Name" />
+                            </div>
+
+                            <div class="category-card-overlay"></div>
+
+                            <div class="category-card-body">
+                                <div class="category-card-name">@category.Name</div>                                
+                            </div>
+
+                            <div class="category-arrow">
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+
+                        </a>
+                    </div>
+                }
+            }
+        </div>
+    </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section class="section bg-surface">
+    <div class="container-xl">
+        <div class="d-flex align-items-end justify-content-between mb-4 flex-wrap gap-3">
+            <div>
+                <p class="section-eyebrow">Хіти сезону</p>
+                <h2 class="section-title mb-0">Топ товари</h2>
+            </div>
+            <a href="pages/catalog.html" class="btn-outline-accent" style="padding:0.6rem 1.5rem;font-size:0.875rem;">
+                Вся колекція <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+        <div class="row g-3">
+            <div class="col-6 col-md-4 col-xl-3 aos-fade">
+                <div class="product-card">
+                    <div class="product-card-img">
+                        <img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop" alt="Боді Ribbed Black" />
+                        <div class="product-card-badges">
+                            <span class="badge-custom badge-hot"><i class="bi bi-fire"></i> Хіт</span>
+                        </div>
+                        <button class="product-card-wishlist" aria-label="Додати в обране"><i class="bi bi-heart"></i></button>
+                    </div>
+                    <div class="product-card-body">
+                        <div class="product-card-category">Боді</div>
+                        <a href="pages/product.html" class="product-card-name stretched-link">Боді Ribbed Black</a>
+
+                        <div class="card-color-dots"><span class="card-color-dot" style="background:#1a1a1a"></span><span class="card-color-dot" style="background:#f5f0eb"></span><span class="card-color-dot" style="background:#c2506a"></span><span class="card-color-dot" style="background:#8B1A2A"></span></div>
+                        <div class="product-price-row">
+                            <span class="product-price">₴890</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-xl-3 aos-fade" style="transition-delay:0.1s">
+                <div class="product-card">
+                    <div class="product-card-img">
+                        <img src="https://images.pexels.com/photos/5935748/pexels-photo-5935748.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop" alt="Комплект нижньої білизни" />
+                        <div class="product-card-badges">
+                            <span class="badge-custom badge-new">NEW</span>
+                        </div>
+                        <button class="product-card-wishlist" aria-label="Додати в обране"><i class="bi bi-heart"></i></button>
+                    </div>
+                    <div class="product-card-body">
+                        <div class="product-card-category">Нижня білизна</div>
+                        <a href="pages/product.html" class="product-card-name stretched-link">Комплект Lace Elegance</a>
+
+                        <div class="card-color-dots"><span class="card-color-dot" style="background:#f5f5f5;outline:1.5px solid rgba(0,0,0,0.18)"></span><span class="card-color-dot" style="background:#1a1a1a"></span><span class="card-color-dot" style="background:#c2506a"></span></div>
+                        <div class="product-price-row">
+                            <span class="product-price">₴1 290</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-xl-3 aos-fade" style="transition-delay:0.2s">
+                <div class="product-card">
+                    <div class="product-card-img">
+                        <img src="https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop" alt="Сукня міні" />
+                        <button class="product-card-wishlist" aria-label="Додати в обране"><i class="bi bi-heart"></i></button>
+                    </div>
+                    <div class="product-card-body">
+                        <div class="product-card-category">Сукні</div>
+                        <a href="pages/product.html" class="product-card-name stretched-link">Сукня Mini Velvet</a>
+
+                        <div class="card-color-dots"><span class="card-color-dot" style="background:#1a1a1a"></span><span class="card-color-dot" style="background:#f5f5f5;outline:1.5px solid rgba(0,0,0,0.18)"></span><span class="card-color-dot" style="background:#f5f0eb"></span><span class="card-color-dot" style="background:#9e9e9e"></span></div>
+                        <div class="product-price-row">
+                            <span class="product-price product-price-sale">₴1 490</span>
+                            <span class="product-price-old">₴1 790</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-xl-3 aos-fade" style="transition-delay:0.3s">
+                <div class="product-card">
+                    <div class="product-card-img">
+                        <img src="https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg?auto=compress&cs=tinysrgb&w=400&h=600&fit=crop" alt="Комбінезон" />
+                        <div class="product-card-badges">
+                            <span class="badge-custom badge-accent"><i class="bi bi-stars"></i> Топ</span>
+                        </div>
+                        <button class="product-card-wishlist" aria-label="Додати в обране"><i class="bi bi-heart"></i></button>
+                    </div>
+                    <div class="product-card-body">
+                        <div class="product-card-category">Комбінезони</div>
+                        <a href="pages/product.html" class="product-card-name stretched-link">Комбінезон Satin Night</a>
+
+                        <div class="card-color-dots"><span class="card-color-dot" style="background:#8B1A2A"></span><span class="card-color-dot" style="background:#1a1a1a"></span><span class="card-color-dot" style="background:#f5f0eb"></span></div>
+                        <div class="product-price-row">
+                            <span class="product-price">₴1 650</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT STRIP -->
+<section class="section-sm bg-surface" style="overflow:hidden;">
+    <div class="container-xl">
+        <div class="row g-0 align-items-stretch">
+
+            <!-- OWNER PHOTO — tall portrait -->
+            <div class="col-12 col-md-6 col-lg-5" style="min-height:280px;max-height:600px;">
+                <img src="https://images.pexels.com/photos/1391498/pexels-photo-1391498.jpeg?auto=compress&cs=tinysrgb&w=700&h=900&fit=crop&crop=top"
+                     alt="Власниця SKINZ"
+                     style="width:100%;height:100%;min-height:280px;object-fit:cover;object-position:top center;display:block;border-radius:var(--radius-sm) var(--radius-sm) 0 0;">
+            </div>
+
+            <!-- TEXT BLOCK -->
+            <div class="col-lg-7 col-md-6 d-flex align-items-center px-3 px-md-4 px-lg-5 py-4 py-lg-5">
+                <div>
+                    <p class="section-eyebrow">Про бренд</p>
+                    <h2 class="section-title mb-3">SKINZ — одяг<br />з характером</h2>
+
+                    <p style="color:var(--color-text-muted);line-height:1.8;margin-bottom:1.25rem;">
+                        Ми створюємо одяг для жінок, які знають, чого хочуть. Кожна деталь — від вибору тканини до фінального крою — продумана з любов'ю та повагою до вашого тіла і вашого часу.
+                    </p>
+                    <p style="color:var(--color-text-muted);line-height:1.8;margin-bottom:2rem;">
+                        Боді, сукні, комбінезони та нижня білизна SKINZ — це не просто речі, це впевненість у собі щодня.
+                    </p>
+
+                    <!-- OWNER INFO -->
+                    <div style="margin-bottom:1.75rem;">
+                        <div style="font-size:1.125rem;font-weight:700;margin-bottom:0.2rem;">Ім'я Засновниці</div>
+                        <div style="font-size:0.78rem;color:var(--color-accent);letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.85rem;">Засновниця &amp; Дизайнер</div>
+                        <p style="color:var(--color-text-muted);font-size:0.9375rem;line-height:1.75;margin:0;">
+                            Тут можна розповісти про засновницю — її натхнення, цінності та шлях до створення SKINZ. Декілька речень про бачення бренду та особисту місію.
+                        </p>
+                    </div>
+
+                    <!-- SOCIAL LINKS -->
+                    <div class="d-flex align-items-center gap-3 mb-4" style="flex-wrap:wrap;">
+                        <a href="#" class="d-flex align-items-center gap-2 text-small fw-semibold"
+                           style="color:var(--color-text);text-decoration:none;transition:color var(--transition);"
+                           onmouseover="this.style.color='var(--color-accent)'" onmouseout="this.style.color='var(--color-text)'">
+                            <i class="bi bi-instagram" style="font-size:1.1rem;"></i> Instagram
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-2 text-small fw-semibold"
+                           style="color:var(--color-text);text-decoration:none;transition:color var(--transition);"
+                           onmouseover="this.style.color='var(--color-accent)'" onmouseout="this.style.color='var(--color-text)'">
+                            <i class="bi bi-facebook" style="font-size:1.1rem;"></i> Facebook
+                        </a>
+                        <a href="#" class="d-flex align-items-center gap-2 text-small fw-semibold"
+                           style="color:var(--color-text);text-decoration:none;transition:color var(--transition);"
+                           onmouseover="this.style.color='var(--color-accent)'" onmouseout="this.style.color='var(--color-text)'">
+                            <i class="bi bi-tiktok" style="font-size:1rem;"></i> TikTok
+                        </a>
+                    </div>
+
+                    <a href="pages/categories.html" class="btn-accent">Наші колекції <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY US -->
+<link rel="stylesheet" href="css/index.css" />
+
+<section id="whyUs">
+    <div class="container-xl" style="position:relative;">
+
+        <!-- Header -->
+        <div class="row align-items-end mb-2">
+            <div class="col-lg-6 why-heading">
+                <p class="section-eyebrow" style="color:var(--color-accent);">Наші переваги</p>
+                <h2 style="font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-0.03em;color:#F5F5F5;margin:0;line-height:1.15;">
+                    Чому обирають<br>SKINZ?
+                </h2>
+            </div>
+            <div class="col-lg-6 mt-4 mt-lg-0 text-lg-end why-stat">
+                <div class="why-stat-num"><span id="whyCounter">0</span> +</div>
+                <p style="color:rgba(245,245,245,0.45);font-size:0.875rem;margin:0.3rem 0 0;">задоволених клієнток по всій Україні</p>
+            </div>
+        </div>
+
+        <div class="why-header-line mt-4"></div>
+
+        <!-- Feature items -->
+        <div class="row g-0">
+
+            <div class="col-12 col-lg-3 why-item" style="transition-delay:0s;">
+                <div class="why-num">01</div>
+                <div class="why-icon"><i class="bi bi-scissors"></i></div>
+                <h4 class="why-title">Власне виробництво</h4>
+                <p class="why-desc">Розробляємо та шиємо в Україні. Контролюємо якість кожного виробу від ескізу до готового одягу</p>
+            </div>
+
+            <div class="col-12 col-lg-3 why-item why-item-right" style="transition-delay:0.12s;">
+                <div class="why-num">02</div>
+                <div class="why-icon"><i class="bi bi-rulers"></i></div>
+                <h4 class="why-title">Розміри XS–XL</h4>
+                <p class="why-desc">Повна лінійка розмірів. Детальна таблиця вимірів для ідеального підбору без примірки</p>
+            </div>
+
+            <div class="col-12 col-lg-3 why-item" style="transition-delay:0.24s;">
+                <div class="why-num">03</div>
+                <div class="why-icon"><i class="bi bi-gem"></i></div>
+                <h4 class="why-title">Якісні матеріали</h4>
+                <p class="why-desc">Мереживо, рибана, атлас, мікрофібра — тільки приємні до тіла, сертифіковані тканини</p>
+            </div>
+
+            <div class="col-12 col-lg-3 why-item why-item-right" style="transition-delay:0.36s;">
+                <div class="why-num">04</div>
+                <div class="why-icon"><i class="bi bi-box-seam"></i></div>
+                <h4 class="why-title">Красиве пакування</h4>
+                <p class="why-desc">Кожне замовлення пакується в фірмову коробку. Ідеально як подарунок</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- CTA BANNER -->
+<section class="section-sm">
+    <div class="container-xl">
+        <div class="cta-banner aos-fade">
+            <p class="section-eyebrow" style="justify-content:center">Спеціальна пропозиція</p>
+            <h2 class="cta-title">-15% на перше замовлення</h2>
+            <p class="cta-desc">Підпишіться на нашу розсилку та отримайте промокод на першу покупку</p>
+            <div class="d-flex flex-wrap gap-3 justify-content-center">
+                <a href="pages/catalog.html" class="btn-accent btn-lg-custom">
+                    <i class="bi bi-bag-heart"></i> Обрати зараз
+                </a>
+                <a href="pages/contacts.html" class="btn-outline-light btn-lg-custom">Зв'язатися з нами</a>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Головна — SKINZ Адмін</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../css/admin.css"/>
+</head>
+<body>
+
+<div class="admin-overlay-bg" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+<aside class="admin-sidebar" id="adminSidebar">
+  <div class="admin-sidebar-logo">
+    <div class="logo-mark">S</div>
+    <div class="logo-text">
+      <div class="brand">SKINZ</div>
+      <div class="sub">Адміністрування</div>
+    </div>
+  </div>
+  <nav class="admin-nav">
+    <a href="admin.html" class="admin-nav-link active">
+      <span class="nav-icon-wrap"><i class="bi bi-house"></i></span> Головна
+    </a>
+    <div class="admin-nav-label">Керування</div>
+    <a href="admin-categories.html" class="admin-nav-link">
+      <span class="nav-icon-wrap"><i class="bi bi-grid-3x3-gap"></i></span> Категорії
+    </a>
+    <a href="admin-products.html" class="admin-nav-link">
+      <span class="nav-icon-wrap"><i class="bi bi-bag"></i></span> Товари
+    </a>
+    <a href="admin-orders.html" class="admin-nav-link">
+      <span class="nav-icon-wrap"><i class="bi bi-receipt"></i></span> Замовлення
+    </a>
+    <div class="admin-nav-label">Сайт</div>
+    <a href="admin-banners.html" class="admin-nav-link">
+      <span class="nav-icon-wrap"><i class="bi bi-image"></i></span> Банери
+    </a>
+    <a href="admin-settings.html" class="admin-nav-link">
+      <span class="nav-icon-wrap"><i class="bi bi-gear"></i></span> Налаштування
+    </a>
+  </nav>
+  <div class="admin-sidebar-footer">
+    <a href="../index.html" target="_blank">
+      <i class="bi bi-arrow-up-right-square"></i> Перейти на сайт
+    </a>
+    <button onclick="adminLogout()" style="background:none;border:none;cursor:pointer;color:var(--muted);font-size:.8125rem;font-family:inherit;display:flex;align-items:center;gap:.4rem;padding:.5rem 0;transition:color .15s" onmouseover="this.style.color='#DC2626'" onmouseout="this.style.color=''">
+      <i class="bi bi-box-arrow-left"></i> Вийти
+    </button>
+  </div>
+</aside>
+
+<div class="admin-main">
+  <div class="admin-mobile-topbar">
+    <span class="brand">SKINZ<span>.</span></span>
+    <button class="admin-hamburger" onclick="toggleSidebar()"><i class="bi bi-list"></i></button>
+  </div>
+
+  <div class="admin-topbar">
+    <div class="admin-topbar-left">
+      <div class="topbar-page-icon"><i class="bi bi-house"></i></div>
+      <div class="admin-topbar-title">Головна</div>
+    </div>
+  </div>
+
+  <div class="admin-content">
+    <div style="margin-bottom:1.5rem">
+      <h2 style="font-size:1.375rem;font-weight:800;letter-spacing:-0.03em;margin:0 0 .25rem">Панель управління</h2>
+      <p style="color:var(--muted);font-size:.875rem;margin:0">Огляд активності сайту SKINZ</p>
+    </div>
+
+    <div class="admin-stats" style="grid-template-columns:repeat(4,minmax(140px,1fr));margin-bottom:1.75rem">
+      <div class="admin-stat-card">
+        <div class="admin-stat-card__top">
+          <div class="admin-stat-card__label">Переглядів сьогодні</div>
+          <div class="admin-stat-card__icon"><i class="bi bi-eye"></i></div>
+        </div>
+        <div class="admin-stat-card__value" id="dashViews">—</div>
+      </div>
+      <div class="admin-stat-card">
+        <div class="admin-stat-card__top">
+          <div class="admin-stat-card__label">Товарів у каталозі</div>
+          <div class="admin-stat-card__icon"><i class="bi bi-bag"></i></div>
+        </div>
+        <div class="admin-stat-card__value" id="dashProducts">—</div>
+      </div>
+      <div class="admin-stat-card">
+        <div class="admin-stat-card__top">
+          <div class="admin-stat-card__label">Категорій</div>
+          <div class="admin-stat-card__icon"><i class="bi bi-grid-3x3-gap"></i></div>
+        </div>
+        <div class="admin-stat-card__value" id="dashCategories">—</div>
+      </div>
+      <div class="admin-stat-card">
+        <div class="admin-stat-card__top">
+          <div class="admin-stat-card__label">Замовлень</div>
+          <div class="admin-stat-card__icon"><i class="bi bi-receipt"></i></div>
+        </div>
+        <div class="admin-stat-card__value">0</div>
+      </div>
+    </div>
+
+    <div class="admin-section-card">
+      <div class="admin-section-card__header">
+        <div class="admin-section-card__title">Швидкий доступ</div>
+      </div>
+      <div class="admin-section-card__body">
+        <div class="dash-quick-grid">
+          <a href="admin-categories.html" class="dash-quick-card">
+            <div class="dash-quick-icon"><i class="bi bi-grid-3x3-gap"></i></div>
+            <div><div class="dash-quick-label">Категорії</div><div class="dash-quick-sub">Управління категоріями</div></div>
+          </a>
+          <a href="admin-products.html" class="dash-quick-card">
+            <div class="dash-quick-icon"><i class="bi bi-bag"></i></div>
+            <div><div class="dash-quick-label">Товари</div><div class="dash-quick-sub">Каталог товарів</div></div>
+          </a>
+          <a href="admin-banners.html" class="dash-quick-card">
+            <div class="dash-quick-icon"><i class="bi bi-image"></i></div>
+            <div><div class="dash-quick-label">Банери</div><div class="dash-quick-sub">Слайдер на головній</div></div>
+          </a>
+          <a href="../index.html" target="_blank" class="dash-quick-card">
+            <div class="dash-quick-icon"><i class="bi bi-arrow-up-right-square"></i></div>
+            <div><div class="dash-quick-label">Відкрити сайт</div><div class="dash-quick-sub">Переглянути у новій вкладці</div></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="../js/admin-auth.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>
